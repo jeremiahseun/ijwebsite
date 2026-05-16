@@ -42,10 +42,22 @@ export default function Colophon() {
             </p>
           </div>
           <div>
+            <style>{`
+              .colo-r a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--rule); transition: color .25s, border-color .25s; }
+              .colo-r a:hover { color: var(--accent-ink); border-color: var(--accent); }
+            `}</style>
             {colophonMeta.map((r) => (
               <div key={r.k} className="colo-r">
                 <div style={{ color: "var(--muted)", letterSpacing: "0.1em", textTransform: "uppercase", fontSize: 10.5 }}>{r.k}</div>
-                <div style={{ whiteSpace: "pre-line" }}>{r.v}</div>
+                <div style={{ whiteSpace: "pre-line" }}>
+                  {r.k === "Source" ? (
+                    <a href={`https://${r.v}`} target="_blank" rel="noopener noreferrer">
+                      {r.v}
+                    </a>
+                  ) : (
+                    r.v
+                  )}
+                </div>
               </div>
             ))}
           </div>

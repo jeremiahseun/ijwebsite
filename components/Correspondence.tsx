@@ -74,7 +74,7 @@ export default function Correspondence() {
                 <path d="M8 2v8m0 0L4.5 6.5M8 10l3.5-3.5M2 13h12" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
               Download CV
-              <span style={{ color: "oklch(75% 0 0)", fontSize: 9.5, letterSpacing: "0.1em", borderLeft: "1px solid oklch(50% 0 0)", paddingLeft: 12 }}>PDF · 2 pages</span>
+              <span style={{ color: "oklch(75% 0 0)", fontSize: 9.5, letterSpacing: "0.1em", borderLeft: "1px solid oklch(50% 0 0)", paddingLeft: 12 }}>PDF · 3 pages</span>
             </a>
           </div>
         </div>

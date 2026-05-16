@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Jeremiah Israel — Senior Mobile & SDK Engineer Portfolio
 
-## Getting Started
+This is the source code for my personal portfolio website, available at [jeremiah.israel](https://jeremiah.israel).
 
-First, run the development server:
+## 01. Purpose
+This repository contains my professional CV, a catalogue of my work, and a record of my contributions to the mobile and SDK landscape. It is designed to be a high-fidelity, performance-oriented document of my craft.
 
+## 02. Open for Copying
+**This repository is open-source.** If you find the design, the architecture, or the aesthetics useful, you are free to fork, copy, and modify it for your own use. I only ask that you give credit where it's due and make it your own.
+
+## 03. Technical Specifications
+- **Framework**: [Next.js 15+](https://nextjs.org) (App Router)
+- **Language**: TypeScript
+- **Styling**: Vanilla CSS with OKLCH color spaces for high-dynamic range color.
+- **Animation**: CSS transitions and custom "reveal" logic for a tactile, document-like feel.
+- **Design Philosophy**: Minimalist, document-centric, with a focus on typography (Instrument Serif, Newsreader, IBM Plex Mono).
+- **Deployment**: Static export, optimized for fast delivery.
+
+## 04. Getting Started
+
+First, install dependencies:
+```bash
+npm install
+```
+
+Then, run the development server:
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 05. Structure
+- `/app`: Routing and global layouts.
+- `/components`: Modular UI components (Masthead, Catalogue, Apparatus, etc.).
+- `/data`: Centralized content management in `content.ts`.
+- `/public`: Static assets (PDFs, logos, favicons).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Lagos, MMXXVI*
